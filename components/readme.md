@@ -11,6 +11,6 @@ The components have been created in order to assist users of DitroniX boards and
 	 - This is for use on the ATM90E36 based Mains Energy Monitors
 	 - [EPEM](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor)
 	 - [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor)
- - [**TCA6408**](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/components/TCA6408"TCA6408")
+ - [**TCA6408**](./tca6408/)
 	 - 260612 - This is a test component and is work in progress
 	 - [WREN](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation)
