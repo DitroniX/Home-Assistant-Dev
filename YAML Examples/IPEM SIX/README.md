@@ -1,5 +1,7 @@
 # IPEM SIX | ESP32C5 | DUAL ATM90E32 IoT Mains Power Energy Monitor
 
+[Home Assistant guide](https://ditronix.github.io/projects/home-assistant/) · [Home Assistant brochure](https://ditronix.github.io/projects/home-assistant/brochure/)
+
 ## **IPEM SIX - ESPHome Example Code**
 
 This is a fully working ESPHome YAML development code for IPEM SIX, for Home Assistant.
