@@ -22,11 +22,11 @@ Read the selected example’s configuration and any companion setup notes before
 These ESPHome Components are under development and are subject to change as feedback is provided from the community.
 
 The components have been created in order to assist users of DitroniX boards and ESPHome development.  Hopefully these will eventually be incorporated within HA/ESPHome.
-[![DitroniX Wiki Pages](https://github.com/DitroniX/Home-Assistant-Dev/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/Home-Assistant-Dev/wiki)
+[![DitroniX Wiki Pages](https://github.com/DitroniX/Home-Assistant-Dev/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/home-assistant/)
 
 [![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/Home-Assistant-Dev/discussions)
 
- - [**ATM90E36**](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/components/ATM90E36 "ATM90E36")
+ - [**ATM90E36**](https://ditronix.github.io/code/Home-Assistant-Dev/components/ATM90E36/ "ATM90E36")
 	 - This is for use on the ATM90E36 based Mains Energy Monitors
 	 - [EPEM](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor)
 	 - [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor)
@@ -40,7 +40,7 @@ The components have been created in order to assist users of DitroniX boards and
 
 | Project resources | Community and support |
 | --- | --- |
-| [Code examples](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/components) for firmware and sketches | [Discussions](https://github.com/DitroniX/Home-Assistant-Dev/discussions) for questions and feedback |
+| [Code examples](https://ditronix.github.io/code/Home-Assistant-Dev/components/) for firmware and sketches | [Discussions](https://github.com/DitroniX/Home-Assistant-Dev/discussions) for questions and feedback |
 | [Datasheets and information](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/Datasheets%20and%20Information) for hardware documentation | [Issues](https://github.com/DitroniX/Home-Assistant-Dev/issues) for bug reports and fixes |
 | [Files and Code Folders](https://ditronix.github.io/repositories.html) for the repository directory | [Contact DitroniX](https://ditronix.net/pages/contact) |
 | [Project documentation](https://ditronix.github.io/projects/home-assistant/) · [Product brochure](https://ditronix.github.io/projects/home-assistant/brochure/) | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |

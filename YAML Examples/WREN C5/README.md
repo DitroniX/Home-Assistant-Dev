@@ -423,7 +423,7 @@ The design prioritizes safe motor shutdown and automatic recovery while maintain
 
 | Project resources | Community and support |
 | --- | --- |
-| [Code examples](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/components) for firmware and sketches | [Discussions](https://github.com/DitroniX/Home-Assistant-Dev/discussions) for questions and feedback |
+| [Code examples](https://ditronix.github.io/code/Home-Assistant-Dev/components/) for firmware and sketches | [Discussions](https://github.com/DitroniX/Home-Assistant-Dev/discussions) for questions and feedback |
 | [Datasheets and information](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/Datasheets%20and%20Information) for hardware documentation | [Issues](https://github.com/DitroniX/Home-Assistant-Dev/issues) for bug reports and fixes |
 | [Files and Code Folders](https://ditronix.github.io/repositories.html) for the repository directory | [Contact DitroniX](https://ditronix.net/pages/contact) |
 | [Project documentation](https://ditronix.github.io/projects/home-assistant/) · [Product brochure](https://ditronix.github.io/projects/home-assistant/brochure/) | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
