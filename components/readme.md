@@ -5,11 +5,18 @@
 
 Read the selected example’s configuration and any companion setup notes before validating or installing it. Check board pins, calibration, network settings and your own credentials before flashing.
 
-| Folder | Contents |
+### Metering and calibration
+
+| Example or folder | What it provides |
 | --- | --- |
-| [ATM90E36](ATM90E36/) | Python scripts and examples (5 entry files). |
-| [ATM90E36 Dev](ATM90E36_Dev/) | Python scripts and examples (3 entry files). |
-| [tca6408](tca6408/) | Python scripts and examples. |
+| [ATM90E36](ATM90E36/) | Exercise the named ATM90-series metering chip and inspect its measurements. |
+| [ATM90E36 Dev](ATM90E36_Dev/) | Exercise the named ATM90-series metering chip and inspect its measurements. |
+
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
+| --- | --- |
+| [tca6408](tca6408/) | Exercise GPIO through the I²C expander. |
 <!-- /ditronix-code-index -->
 
 These ESPHome Components are under development and are subject to change as feedback is provided from the community.
