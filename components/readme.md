@@ -1,5 +1,17 @@
 ## Home Assistant - ESPHome Components
 
+<!-- ditronix-code-index -->
+## Example index
+
+Read the selected example’s configuration and any companion setup notes before validating or installing it. Check board pins, calibration, network settings and your own credentials before flashing.
+
+| Folder | Contents |
+| --- | --- |
+| [ATM90E36](ATM90E36/) | Python scripts and examples (5 entry files). |
+| [ATM90E36 Dev](ATM90E36_Dev/) | Python scripts and examples (3 entry files). |
+| [tca6408](tca6408/) | Python scripts and examples. |
+<!-- /ditronix-code-index -->
+
 These ESPHome Components are under development and are subject to change as feedback is provided from the community.
 
 The components have been created in order to assist users of DitroniX boards and ESPHome development.  Hopefully these will eventually be incorporated within HA/ESPHome.
