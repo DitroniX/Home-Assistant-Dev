@@ -1,5 +1,7 @@
 # IPEM SIX | ESP32C5 | DUAL ATM90E32 IoT Mains Power Energy Monitor
 
+**ESPHome setup** · Choose the YAML for your board and example. The YAML sets the board to `esp32-c5-devkitc-1`. Fill in any required `!secret` values in your local `secrets.yaml`. Validate the YAML in ESPHome Device Builder before installing it.
+
 [Home Assistant guide](https://ditronix.github.io/projects/home-assistant/) · [Home Assistant brochure](https://ditronix.github.io/projects/home-assistant/brochure/)
 
 ## **IPEM SIX - ESPHome Example Code**
