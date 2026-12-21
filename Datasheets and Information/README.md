@@ -10,7 +10,7 @@ Hardware reference files, component documents and design graphics available in t
 
 - [Atmel M90E36A Datasheet (Annotated)](Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)
 - [Atmel-46004-SE-M90E36A-Datasheet](Atmel-46004-SE-M90E36A-Datasheet.pdf)
-- [Atmel-46104-SE-M90E36A- ApplicationNote](Atmel-46104-SE-M90E36A-%20ApplicationNote%20.pdf)
+- [Atmel-46104-SE-M90E36A- ApplicationNote](Atmel-46104-SE-M90E36A-%20ApplicationNote.pdf)
 - [TCA6408A Datasheet](TCA6408A%20Datasheet.pdf)
 
 ## Board graphics and illustrations
