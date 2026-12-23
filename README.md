@@ -5,7 +5,7 @@ Connect supported DitroniX boards to Home Assistant using the ESPHome examples i
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Getting started](https://docs.ditronix.net/projects/home-assistant/Creating-Your-First-Device-in-Home-Assistant---ESPHome) · [YAML examples](https://docs.ditronix.net/code/Home-Assistant-Dev/YAML%20Examples/) · [Components](https://docs.ditronix.net/code/Home-Assistant-Dev/components/) · [Discussions](https://github.com/DitroniX/Home-Assistant-Dev/discussions)
+[Getting started](https://docs.ditronix.net/projects/home-assistant/Creating-Your-First-Device-in-Home-Assistant---ESPHome) · [YAML examples](https://docs.ditronix.net/code/Home-Assistant-Dev/YAML%20Examples/) · [Components](https://docs.ditronix.net/code/Home-Assistant-Dev/components/) · [Project updates](https://docs.ditronix.net/projects/home-assistant/Updates) · [Discussions](https://github.com/DitroniX/Home-Assistant-Dev/discussions)
 <!-- /ditronix-guide-links -->
 
 [Project documentation](https://ditronix.github.io/projects/home-assistant/) · [Home Assistant brochure](https://ditronix.github.io/projects/home-assistant/brochure/) · [ESPHome Device Builder guide](https://esphome.io/guides/getting_started_hassio/)
