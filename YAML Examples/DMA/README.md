@@ -1,6 +1,6 @@
 # Getting started with IPEM S3-AI DMA
 
-Interested in exploring raw voltage and current waveforms with Home Assistant and ESPHome? The IPEM S3-AI DMA examples are being developed and tested in the board's [S3 DMA folder](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA).
+Interested in exploring raw voltage and current waveforms with Home Assistant and ESPHome? The IPEM S3-AI DMA examples are being developed and tested in the board's [S3 DMA folder](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/).
 
 ## Why are the examples in the S3 repository?
 
@@ -14,6 +14,6 @@ This Home Assistant section is a starting point for finding those resources. It 
 
 1. Read [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) to understand DMA and prepare the board, including the power-mode jumpers and JP9.
 2. Follow [DMA Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples) for firmware commands, measured results and waveform capture. The first hardware tests use the Arduino-framework example with the CT load off.
-3. Visit the [Home Assistant / ESPHome overview](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI) for the integration approach and links to the [ESPHome development examples](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA/WIP/ESPHome).
+3. Visit the [Home Assistant / ESPHome overview](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI) for the integration approach and links to the [ESPHome development examples](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/WIP/ESPHome/).
 
 The examples are a work in progress. The documented Arduino bench tests have been run on the board; ESPHome hardware validation is the next phase and remains pending.
