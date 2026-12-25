@@ -45,6 +45,12 @@ Connect supported DitroniX boards to Home Assistant using board-specific ESPHome
 
 Use the board's installation guidance for power, wiring and operating limits. Keep independent safety controls for equipment where unintended movement or failure could cause harm.
 
+## DMA with IPEM S3-AI
+
+[DMA overview and ESPHome context](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI) · [Code-directory reference](YAML%20Examples/DMA/) · [Canonical S3 DMA firmware](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA)
+
+All DMA firmware remains in the S3 repository, including the ESPHome variants. This repository cross-references it; ESPHome physical validation is pending.
+
 ## Development and support
 
 These are board-specific examples. Review the release notes and validate on your hardware before relying on them. Contributions and questions are welcome in [Discussions](https://github.com/DitroniX/Home-Assistant-Dev/discussions). Report reproducible problems in [Issues](https://github.com/DitroniX/Home-Assistant-Dev/issues).
